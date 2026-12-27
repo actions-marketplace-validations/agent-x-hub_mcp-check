@@ -1,5 +1,8 @@
 name: MCP contract check
 description: Check a local MCP tools snapshot for breaking changes and context growth
+branding:
+  icon: check-circle
+  color: blue
 inputs:
   current:
     description: Path to the candidate tools JSON file
