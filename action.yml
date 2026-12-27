@@ -1,4 +1,4 @@
-name: MCP contract check
+name: MCP Check Contract & Token Diff
 description: Check a local MCP tools snapshot for breaking changes and context growth
 branding:
   icon: check-circle
