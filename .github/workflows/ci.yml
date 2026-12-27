@@ -1,0 +1,25 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: go vet ./... && go test -race ./...
+      - uses: ./
+        with:
+          baseline: testdata/base.json
+          current: testdata/compatible.json
+          max-tokens: '500'
+      - id: regression
+        continue-on-error: true
+        uses: ./
+        with:
+          baseline: testdata/base.json
+          current: testdata/breaking.json
+      - if: steps.regression.outcome != 'failure'
+        run: exit 1

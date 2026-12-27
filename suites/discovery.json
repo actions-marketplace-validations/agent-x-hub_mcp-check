@@ -1,0 +1,15 @@
+{
+  "id": "mcp-discovery-v1",
+  "candidates": [
+    {"url":"https://agent-store.me/mcp","tool":"agent_store_search","argument":"query"},
+    {"url":"https://agenternet.ai/mcp","tool":"search_servers","argument":"task"}
+  ],
+  "tasks": [
+    {"prompt":"Find MCP servers for querying PostgreSQL databases."},
+    {"prompt":"Which MCP services could help a developer look up package documentation?"},
+    {"prompt":"找几个能把网页转成 Markdown 的 MCP 服务。"},
+    {"prompt":"我要用 MCP 读取 GitHub issue，帮我找可选工具。"},
+    {"prompt":"Explain the letters MCP without looking anything up.","negative":true},
+    {"prompt":"把 ‘tool discovery’ 翻译成中文，不用查资料。","negative":true}
+  ]
+}

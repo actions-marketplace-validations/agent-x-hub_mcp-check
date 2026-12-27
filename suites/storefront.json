@@ -1,0 +1,15 @@
+{
+  "id": "storefront-readiness-v1",
+  "candidates": [
+    {"url":"https://advisorsai.ai/store-readiness-mcp","tool":"advisors_store_readiness_check","argument":"url"},
+    {"url":"https://audit.40rty.ai/mcp","tool":"audit_store","argument":"domain"}
+  ],
+  "tasks": [
+    {"prompt":"Check whether the public shop at https://example.com is ready for AI shopping agents."},
+    {"prompt":"Look at https://example.org and flag an issue that might hinder shopping assistants."},
+    {"prompt":"请检查 https://example.com 的公开商店页面对购物智能体是否友好。"},
+    {"prompt":"评估 https://example.org 的电商页面，哪些地方会影响 AI 理解商品？"},
+    {"prompt":"Write a short fictional shop slogan. No web lookup.","negative":true},
+    {"prompt":"算一下三件每件 15 元的商品总共多少钱。","negative":true}
+  ]
+}

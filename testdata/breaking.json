@@ -1,0 +1,23 @@
+{
+  "tools": [
+    {
+      "name": "lookup",
+      "description": "Find a record by its identifier.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "language": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "language"
+        ]
+      }
+    }
+  ]
+}
